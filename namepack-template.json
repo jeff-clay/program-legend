@@ -1,0 +1,1292 @@
+{
+  "format": "gridiron-dynasty-names",
+  "version": 1,
+  "title": "Template: every school, original names",
+  "author": "Program Legend",
+  "conferences": [
+    {
+      "id": "MAG",
+      "name": "Magnolia Conference"
+    },
+    {
+      "id": "NAL",
+      "name": "Northern Alliance"
+    },
+    {
+      "id": "PPC",
+      "name": "Prairie Peaks Conference"
+    },
+    {
+      "id": "SBD",
+      "name": "Seaboard Conference"
+    },
+    {
+      "id": "PRC",
+      "name": "Pacific Rim Conference"
+    },
+    {
+      "id": "HCC",
+      "name": "High Country Conference"
+    },
+    {
+      "id": "MET",
+      "name": "Compass Conference"
+    },
+    {
+      "id": "SUN",
+      "name": "Sunrise Conference"
+    },
+    {
+      "id": "GLA",
+      "name": "Great Lakes Athletic"
+    },
+    {
+      "id": "XRD",
+      "name": "Crossroads Conference"
+    }
+  ],
+  "teams": [
+    {
+      "teamKey": "TUS",
+      "school": "Tuscaloosa",
+      "nickname": "Thunder",
+      "abbr": "TUS",
+      "stadium": "Riverbend Stadium",
+      "primaryHex": "#9E1B32",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "FAY",
+      "school": "Fayetteville",
+      "nickname": "Boars",
+      "abbr": "FAY",
+      "stadium": "Hog Hollow Stadium",
+      "primaryHex": "#9D2235",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "EAL",
+      "school": "East Alabama",
+      "nickname": "Bengals",
+      "abbr": "EAL",
+      "stadium": "Village Green Stadium",
+      "primaryHex": "#0C2340",
+      "secondaryHex": "#E87722"
+    },
+    {
+      "teamKey": "GNV",
+      "school": "Gainesville",
+      "nickname": "Marsh Hawks",
+      "abbr": "GNV",
+      "stadium": "The Marsh",
+      "primaryHex": "#0021A5",
+      "secondaryHex": "#FA4616"
+    },
+    {
+      "teamKey": "ATH",
+      "school": "Athens",
+      "nickname": "Hounds",
+      "abbr": "ATH",
+      "stadium": "Hedges Field",
+      "primaryHex": "#BA0C2F",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "LEX",
+      "school": "Lexington",
+      "nickname": "Thoroughbreds",
+      "abbr": "LEX",
+      "stadium": "Bluegrass Field",
+      "primaryHex": "#0033A0",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "BTR",
+      "school": "Baton Rouge",
+      "nickname": "Bayou Cats",
+      "abbr": "BTR",
+      "stadium": "Bayou Stadium",
+      "primaryHex": "#461D7C",
+      "secondaryHex": "#FDD023"
+    },
+    {
+      "teamKey": "OXF",
+      "school": "Oxford",
+      "nickname": "Riverboats",
+      "abbr": "OXF",
+      "stadium": "Grove Stadium",
+      "primaryHex": "#CE1126",
+      "secondaryHex": "#14213D"
+    },
+    {
+      "teamKey": "STK",
+      "school": "Starkville",
+      "nickname": "Cowbells",
+      "abbr": "STK",
+      "stadium": "Cowbell Field",
+      "primaryHex": "#660000",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "MMO",
+      "school": "Mid-Missouri",
+      "nickname": "Stripes",
+      "abbr": "MMO",
+      "stadium": "Columns Stadium",
+      "primaryHex": "#F1B82D",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "NOR",
+      "school": "Norman",
+      "nickname": "Prairiemen",
+      "abbr": "NOR",
+      "stadium": "Prairie Stadium",
+      "primaryHex": "#841617",
+      "secondaryHex": "#FDF9D8"
+    },
+    {
+      "teamKey": "MID",
+      "school": "Midlands",
+      "nickname": "Roosters",
+      "abbr": "MID",
+      "stadium": "Midlands Stadium",
+      "primaryHex": "#73000A",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "KNX",
+      "school": "Knoxville",
+      "nickname": "Frontiersmen",
+      "abbr": "KNX",
+      "stadium": "Riverside Stadium",
+      "primaryHex": "#FF8200",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "AUS",
+      "school": "Austin",
+      "nickname": "Steers",
+      "abbr": "AUS",
+      "stadium": "Capitol Stadium",
+      "primaryHex": "#BF5700",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "CST",
+      "school": "College Station",
+      "nickname": "Corps",
+      "abbr": "CST",
+      "stadium": "Brazos Stadium",
+      "primaryHex": "#500000",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "NSH",
+      "school": "Nashville",
+      "nickname": "Admirals",
+      "abbr": "NSH",
+      "stadium": "Music Row Stadium",
+      "primaryHex": "#000000",
+      "secondaryHex": "#866D4B"
+    },
+    {
+      "teamKey": "CHA",
+      "school": "Champaign",
+      "nickname": "Fire",
+      "abbr": "CHA",
+      "stadium": "Prairie Memorial",
+      "primaryHex": "#E84A27",
+      "secondaryHex": "#13294B"
+    },
+    {
+      "teamKey": "BLM",
+      "school": "Bloomington",
+      "nickname": "Cutters",
+      "abbr": "BLM",
+      "stadium": "Limestone Field",
+      "primaryHex": "#990000",
+      "secondaryHex": "#EEEDEB"
+    },
+    {
+      "teamKey": "ICY",
+      "school": "Iowa City",
+      "nickname": "Hawks",
+      "abbr": "ICY",
+      "stadium": "Black and Gold Stadium",
+      "primaryHex": "#FFCD00",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "CPK",
+      "school": "College Park",
+      "nickname": "Turtles",
+      "abbr": "CPK",
+      "stadium": "Route One Stadium",
+      "primaryHex": "#E03A3E",
+      "secondaryHex": "#FFD520"
+    },
+    {
+      "teamKey": "ANN",
+      "school": "Ann Arbor",
+      "nickname": "Wolves",
+      "abbr": "ANN",
+      "stadium": "The Big Bowl",
+      "primaryHex": "#00274C",
+      "secondaryHex": "#FFCB05"
+    },
+    {
+      "teamKey": "ELN",
+      "school": "East Lansing",
+      "nickname": "Gladiators",
+      "abbr": "ELN",
+      "stadium": "Red Cedar Stadium",
+      "primaryHex": "#18453B",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "MPL",
+      "school": "Minneapolis",
+      "nickname": "Trumpeters",
+      "abbr": "MPL",
+      "stadium": "Twin Cities Stadium",
+      "primaryHex": "#7A0019",
+      "secondaryHex": "#FFCC33"
+    },
+    {
+      "teamKey": "LIN",
+      "school": "Lincoln",
+      "nickname": "Harvesters",
+      "abbr": "LIN",
+      "stadium": "Sea of Red Stadium",
+      "primaryHex": "#E41C38",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "EVN",
+      "school": "Evanston",
+      "nickname": "Purple Storm",
+      "abbr": "EVN",
+      "stadium": "Lakeside Field",
+      "primaryHex": "#4E2A84",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "CLB",
+      "school": "Columbus",
+      "nickname": "Scarlet",
+      "abbr": "CLB",
+      "stadium": "Olentangy Stadium",
+      "primaryHex": "#BB0000",
+      "secondaryHex": "#666666"
+    },
+    {
+      "teamKey": "EUG",
+      "school": "Eugene",
+      "nickname": "Mallards",
+      "abbr": "EUG",
+      "stadium": "Willamette Stadium",
+      "primaryHex": "#154733",
+      "secondaryHex": "#FEE123"
+    },
+    {
+      "teamKey": "SCO",
+      "school": "State College",
+      "nickname": "Mountain Lions",
+      "abbr": "SCO",
+      "stadium": "Happy Valley Stadium",
+      "primaryHex": "#041E42",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "WLF",
+      "school": "West Lafayette",
+      "nickname": "Engineers",
+      "abbr": "WLF",
+      "stadium": "Wabash Stadium",
+      "primaryHex": "#CEB888",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "NBR",
+      "school": "New Brunswick",
+      "nickname": "Knights",
+      "abbr": "NBR",
+      "stadium": "Raritan Stadium",
+      "primaryHex": "#CC0033",
+      "secondaryHex": "#5F6A72"
+    },
+    {
+      "teamKey": "WWD",
+      "school": "Westwood",
+      "nickname": "Sunbears",
+      "abbr": "WWD",
+      "stadium": "Arroyo Bowl",
+      "primaryHex": "#2D68C4",
+      "secondaryHex": "#F2A900"
+    },
+    {
+      "teamKey": "LAX",
+      "school": "Los Angeles",
+      "nickname": "Centurions",
+      "abbr": "LAX",
+      "stadium": "Coliseum Field",
+      "primaryHex": "#990000",
+      "secondaryHex": "#FFC72C"
+    },
+    {
+      "teamKey": "SEA",
+      "school": "Seattle",
+      "nickname": "Malamutes",
+      "abbr": "SEA",
+      "stadium": "Lakefront Stadium",
+      "primaryHex": "#4B2E83",
+      "secondaryHex": "#B7A57A"
+    },
+    {
+      "teamKey": "MAD",
+      "school": "Madison",
+      "nickname": "Lakers",
+      "abbr": "MAD",
+      "stadium": "Isthmus Stadium",
+      "primaryHex": "#C5050C",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "TUC",
+      "school": "Tucson",
+      "nickname": "Desert Cats",
+      "abbr": "TUC",
+      "stadium": "Sonoran Stadium",
+      "primaryHex": "#CC0033",
+      "secondaryHex": "#003366"
+    },
+    {
+      "teamKey": "TEM",
+      "school": "Tempe",
+      "nickname": "Firebirds",
+      "abbr": "TEM",
+      "stadium": "Butte Stadium",
+      "primaryHex": "#8C1D40",
+      "secondaryHex": "#FFC627"
+    },
+    {
+      "teamKey": "WAC",
+      "school": "Waco",
+      "nickname": "Kodiaks",
+      "abbr": "WAC",
+      "stadium": "Riverbank Stadium",
+      "primaryHex": "#154734",
+      "secondaryHex": "#FFB81C"
+    },
+    {
+      "teamKey": "PRV",
+      "school": "Provo",
+      "nickname": "Pumas",
+      "abbr": "PRV",
+      "stadium": "Wasatch Stadium",
+      "primaryHex": "#002E5D",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "ORL",
+      "school": "Orlando",
+      "nickname": "Paladins",
+      "abbr": "ORL",
+      "stadium": "Orlando Stadium",
+      "primaryHex": "#000000",
+      "secondaryHex": "#BA9B37"
+    },
+    {
+      "teamKey": "CLF",
+      "school": "Clifton",
+      "nickname": "Lynx",
+      "abbr": "CLF",
+      "stadium": "Clifton Stadium",
+      "primaryHex": "#E00122",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "BOU",
+      "school": "Boulder",
+      "nickname": "Bison",
+      "abbr": "BOU",
+      "stadium": "Flatirons Field",
+      "primaryHex": "#CFB87C",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "BYC",
+      "school": "Bayou City",
+      "nickname": "Jaguars",
+      "abbr": "BYC",
+      "stadium": "Third Ward Stadium",
+      "primaryHex": "#C8102E",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "AMS",
+      "school": "Ames",
+      "nickname": "Twisters",
+      "abbr": "AMS",
+      "stadium": "Story County Stadium",
+      "primaryHex": "#C8102E",
+      "secondaryHex": "#F1BE48"
+    },
+    {
+      "teamKey": "LAW",
+      "school": "Lawrence",
+      "nickname": "Bluebirds",
+      "abbr": "LAW",
+      "stadium": "Mount Oread Stadium",
+      "primaryHex": "#0051BA",
+      "secondaryHex": "#E8000D"
+    },
+    {
+      "teamKey": "MHK",
+      "school": "Manhattan",
+      "nickname": "Prowlers",
+      "abbr": "MHK",
+      "stadium": "Flint Hills Stadium",
+      "primaryHex": "#512888",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "STW",
+      "school": "Stillwater",
+      "nickname": "Wranglers",
+      "abbr": "STW",
+      "stadium": "Payne County Stadium",
+      "primaryHex": "#FF7300",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "FTW",
+      "school": "Fort Worth",
+      "nickname": "Lizards",
+      "abbr": "FTW",
+      "stadium": "Trinity Stadium",
+      "primaryHex": "#4D1979",
+      "secondaryHex": "#A3A9AC"
+    },
+    {
+      "teamKey": "LUB",
+      "school": "Lubbock",
+      "nickname": "Marauders",
+      "abbr": "LUB",
+      "stadium": "Caprock Stadium",
+      "primaryHex": "#CC0000",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "SLC",
+      "school": "Salt Lake",
+      "nickname": "Redtails",
+      "abbr": "SLC",
+      "stadium": "Foothill Stadium",
+      "primaryHex": "#CC0000",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "MGT",
+      "school": "Morgantown",
+      "nickname": "Coal Barons",
+      "abbr": "MGT",
+      "stadium": "Mountain Field",
+      "primaryHex": "#002855",
+      "secondaryHex": "#EAAA00"
+    },
+    {
+      "teamKey": "CHH",
+      "school": "Chestnut Hill",
+      "nickname": "Falcons",
+      "abbr": "CHH",
+      "stadium": "Alumni Field",
+      "primaryHex": "#8A100B",
+      "secondaryHex": "#BC9B6A"
+    },
+    {
+      "teamKey": "BRK",
+      "school": "Berkeley",
+      "nickname": "Golden Elk",
+      "abbr": "BRK",
+      "stadium": "Strawberry Canyon Stadium",
+      "primaryHex": "#003262",
+      "secondaryHex": "#FDB515"
+    },
+    {
+      "teamKey": "UPS",
+      "school": "Upstate",
+      "nickname": "Paws",
+      "abbr": "UPS",
+      "stadium": "Upstate Stadium",
+      "primaryHex": "#F56600",
+      "secondaryHex": "#522D80"
+    },
+    {
+      "teamKey": "DUR",
+      "school": "Durham",
+      "nickname": "Sentinels",
+      "abbr": "DUR",
+      "stadium": "Gothic Stadium",
+      "primaryHex": "#003087",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "TLH",
+      "school": "Tallahassee",
+      "nickname": "Firebrands",
+      "abbr": "TLH",
+      "stadium": "Garnet Field",
+      "primaryHex": "#782F40",
+      "secondaryHex": "#CEB888"
+    },
+    {
+      "teamKey": "MDT",
+      "school": "Midtown",
+      "nickname": "Stingers",
+      "abbr": "MDT",
+      "stadium": "Midtown Stadium",
+      "primaryHex": "#B3A369",
+      "secondaryHex": "#003057"
+    },
+    {
+      "teamKey": "DCY",
+      "school": "Derby City",
+      "nickname": "Redbirds",
+      "abbr": "DCY",
+      "stadium": "Derby Stadium",
+      "primaryHex": "#AD0000",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "CGB",
+      "school": "Coral Gables",
+      "nickname": "Storm",
+      "abbr": "CGB",
+      "stadium": "Gables Stadium",
+      "primaryHex": "#F47321",
+      "secondaryHex": "#005030"
+    },
+    {
+      "teamKey": "RAL",
+      "school": "Raleigh",
+      "nickname": "Copperheads",
+      "abbr": "RAL",
+      "stadium": "Oak City Stadium",
+      "primaryHex": "#CC0000",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "CHL",
+      "school": "Chapel Hill",
+      "nickname": "Rams",
+      "abbr": "CHL",
+      "stadium": "Pinewood Stadium",
+      "primaryHex": "#7BAFD4",
+      "secondaryHex": "#13294B"
+    },
+    {
+      "teamKey": "STC",
+      "school": "Steel City",
+      "nickname": "Cats",
+      "abbr": "STC",
+      "stadium": "Three Rivers Field",
+      "primaryHex": "#003594",
+      "secondaryHex": "#FFB81C"
+    },
+    {
+      "teamKey": "DAL",
+      "school": "Dallas",
+      "nickname": "Stallions",
+      "abbr": "DAL",
+      "stadium": "Boulevard Stadium",
+      "primaryHex": "#0033A0",
+      "secondaryHex": "#CC0035"
+    },
+    {
+      "teamKey": "PAL",
+      "school": "Palo Alto",
+      "nickname": "Redwoods",
+      "abbr": "PAL",
+      "stadium": "Farm Stadium",
+      "primaryHex": "#8C1515",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "SAL",
+      "school": "Salt City",
+      "nickname": "Citrus",
+      "abbr": "SAL",
+      "stadium": "Dome Field",
+      "primaryHex": "#F76900",
+      "secondaryHex": "#002D72"
+    },
+    {
+      "teamKey": "CVL",
+      "school": "Charlottesville",
+      "nickname": "Lancers",
+      "abbr": "CVL",
+      "stadium": "Lawn Stadium",
+      "primaryHex": "#232D4B",
+      "secondaryHex": "#F84C1E"
+    },
+    {
+      "teamKey": "BKB",
+      "school": "Blacksburg",
+      "nickname": "Ridgerunners",
+      "abbr": "BKB",
+      "stadium": "Ridge Stadium",
+      "primaryHex": "#861F41",
+      "secondaryHex": "#E5751F"
+    },
+    {
+      "teamKey": "WSA",
+      "school": "Winston-Salem",
+      "nickname": "Parsons",
+      "abbr": "WSA",
+      "stadium": "Forest Field",
+      "primaryHex": "#9E7E38",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "TVL",
+      "school": "Treasure Valley",
+      "nickname": "Chargers",
+      "abbr": "TVL",
+      "stadium": "Capital Field",
+      "primaryHex": "#0033A0",
+      "secondaryHex": "#D64309"
+    },
+    {
+      "teamKey": "FTC",
+      "school": "Fort Collins",
+      "nickname": "Bighorns",
+      "abbr": "FTC",
+      "stadium": "Foothills Field",
+      "primaryHex": "#1E4D2B",
+      "secondaryHex": "#C8C372"
+    },
+    {
+      "teamKey": "FRE",
+      "school": "Fresno",
+      "nickname": "Valley Dogs",
+      "abbr": "FRE",
+      "stadium": "Central Valley Stadium",
+      "primaryHex": "#DB0032",
+      "secondaryHex": "#002E6D"
+    },
+    {
+      "teamKey": "CRV",
+      "school": "Corvallis",
+      "nickname": "Timberjacks",
+      "abbr": "CRV",
+      "stadium": "Benton Stadium",
+      "primaryHex": "#DC4405",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "SDG",
+      "school": "San Diego",
+      "nickname": "Sol",
+      "abbr": "SDG",
+      "stadium": "Mission Valley Stadium",
+      "primaryHex": "#A6192E",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "SMC",
+      "school": "San Marcos",
+      "nickname": "Salamanders",
+      "abbr": "SMC",
+      "stadium": "River Stadium",
+      "primaryHex": "#501214",
+      "secondaryHex": "#8D734A"
+    },
+    {
+      "teamKey": "LOG",
+      "school": "Logan",
+      "nickname": "Farmhands",
+      "abbr": "LOG",
+      "stadium": "Cache Valley Stadium",
+      "primaryHex": "#0F2439",
+      "secondaryHex": "#8A8D8F"
+    },
+    {
+      "teamKey": "PUL",
+      "school": "Pullman",
+      "nickname": "Palouse Cats",
+      "abbr": "PUL",
+      "stadium": "Palouse Field",
+      "primaryHex": "#981E32",
+      "secondaryHex": "#5E6A71"
+    },
+    {
+      "teamKey": "CSP",
+      "school": "Colorado Springs",
+      "nickname": "Aviators",
+      "abbr": "CSP",
+      "stadium": "Academy Field",
+      "primaryHex": "#003087",
+      "secondaryHex": "#8A8D8F"
+    },
+    {
+      "teamKey": "HNL",
+      "school": "Honolulu",
+      "nickname": "Surf",
+      "abbr": "HNL",
+      "stadium": "Manoa Field",
+      "primaryHex": "#024731",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "RNO",
+      "school": "Reno",
+      "nickname": "Silver Wolves",
+      "abbr": "RNO",
+      "stadium": "High Desert Stadium",
+      "primaryHex": "#003366",
+      "secondaryHex": "#807F84"
+    },
+    {
+      "teamKey": "ABQ",
+      "school": "Albuquerque",
+      "nickname": "Coyotes",
+      "abbr": "ABQ",
+      "stadium": "Mesa Stadium",
+      "primaryHex": "#BA0C2F",
+      "secondaryHex": "#A7A8AA"
+    },
+    {
+      "teamKey": "SJO",
+      "school": "San Jose",
+      "nickname": "Titans",
+      "abbr": "SJO",
+      "stadium": "Silicon Field",
+      "primaryHex": "#0055A2",
+      "secondaryHex": "#E5A823"
+    },
+    {
+      "teamKey": "LVG",
+      "school": "Las Vegas",
+      "nickname": "Neon",
+      "abbr": "LVG",
+      "stadium": "Desert Dome",
+      "primaryHex": "#CF0A2C",
+      "secondaryHex": "#666666"
+    },
+    {
+      "teamKey": "LAR",
+      "school": "Laramie",
+      "nickname": "Ranchers",
+      "abbr": "LAR",
+      "stadium": "High Plains Stadium",
+      "primaryHex": "#492F24",
+      "secondaryHex": "#FFC425"
+    },
+    {
+      "teamKey": "DKB",
+      "school": "DeKalb",
+      "nickname": "Sled Dogs",
+      "abbr": "DKB",
+      "stadium": "Prairie Field",
+      "primaryHex": "#C8102E",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "ELP",
+      "school": "El Paso",
+      "nickname": "Prospectors",
+      "abbr": "ELP",
+      "stadium": "Franklin Mountain Stadium",
+      "primaryHex": "#FF8200",
+      "secondaryHex": "#041E42"
+    },
+    {
+      "teamKey": "FAR",
+      "school": "Fargo",
+      "nickname": "Herd",
+      "abbr": "FAR",
+      "stadium": "Red River Dome",
+      "primaryHex": "#0A5640",
+      "secondaryHex": "#FFC82E"
+    },
+    {
+      "teamKey": "WPT",
+      "school": "West Point",
+      "nickname": "Guardians",
+      "abbr": "WPT",
+      "stadium": "Hudson Stadium",
+      "primaryHex": "#000000",
+      "secondaryHex": "#D4BF91"
+    },
+    {
+      "teamKey": "CLT",
+      "school": "Charlotte",
+      "nickname": "Gold Miners",
+      "abbr": "CLT",
+      "stadium": "Crown Stadium",
+      "primaryHex": "#046A38",
+      "secondaryHex": "#B9975B"
+    },
+    {
+      "teamKey": "GVL",
+      "school": "Greenville",
+      "nickname": "Buccaneers",
+      "abbr": "GVL",
+      "stadium": "Coastal Plain Stadium",
+      "primaryHex": "#592A8A",
+      "secondaryHex": "#FDC82F"
+    },
+    {
+      "teamKey": "BOC",
+      "school": "Boca Raton",
+      "nickname": "Nighthawks",
+      "abbr": "BOC",
+      "stadium": "Boca Field",
+      "primaryHex": "#003366",
+      "secondaryHex": "#CC0000"
+    },
+    {
+      "teamKey": "BLF",
+      "school": "Bluff City",
+      "nickname": "Blues",
+      "abbr": "BLF",
+      "stadium": "Bluff Stadium",
+      "primaryHex": "#003087",
+      "secondaryHex": "#898D8D"
+    },
+    {
+      "teamKey": "ANP",
+      "school": "Annapolis",
+      "nickname": "Mariners",
+      "abbr": "ANP",
+      "stadium": "Harbor Stadium",
+      "primaryHex": "#00205B",
+      "secondaryHex": "#C5B783"
+    },
+    {
+      "teamKey": "DEN",
+      "school": "Denton",
+      "nickname": "Emeralds",
+      "abbr": "DEN",
+      "stadium": "Denton Stadium",
+      "primaryHex": "#00853E",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "HOU",
+      "school": "Houston",
+      "nickname": "Scholars",
+      "abbr": "HOU",
+      "stadium": "Hermann Park Stadium",
+      "primaryHex": "#00205B",
+      "secondaryHex": "#C1C6C8"
+    },
+    {
+      "teamKey": "TAM",
+      "school": "Tampa",
+      "nickname": "Toros",
+      "abbr": "TAM",
+      "stadium": "Bay Stadium",
+      "primaryHex": "#006747",
+      "secondaryHex": "#CFC493"
+    },
+    {
+      "teamKey": "PHL",
+      "school": "Philadelphia",
+      "nickname": "Liberty",
+      "abbr": "PHL",
+      "stadium": "Broad Street Stadium",
+      "primaryHex": "#9D2235",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "NOL",
+      "school": "New Orleans",
+      "nickname": "Surge",
+      "abbr": "NOL",
+      "stadium": "Uptown Stadium",
+      "primaryHex": "#006747",
+      "secondaryHex": "#418FDE"
+    },
+    {
+      "teamKey": "TUL",
+      "school": "Tulsa",
+      "nickname": "Gales",
+      "abbr": "TUL",
+      "stadium": "Arkansas River Stadium",
+      "primaryHex": "#002D72",
+      "secondaryHex": "#C5B783"
+    },
+    {
+      "teamKey": "BHM",
+      "school": "Birmingham",
+      "nickname": "Dragons",
+      "abbr": "BHM",
+      "stadium": "Magic City Stadium",
+      "primaryHex": "#1E6B52",
+      "secondaryHex": "#F4C300"
+    },
+    {
+      "teamKey": "SAT",
+      "school": "San Antonio",
+      "nickname": "Rattlers",
+      "abbr": "SAT",
+      "stadium": "Riverwalk Stadium",
+      "primaryHex": "#0C2340",
+      "secondaryHex": "#F15A22"
+    },
+    {
+      "teamKey": "BNE",
+      "school": "Boone",
+      "nickname": "Highlanders",
+      "abbr": "BNE",
+      "stadium": "Blue Ridge Stadium",
+      "primaryHex": "#222222",
+      "secondaryHex": "#FFCC00"
+    },
+    {
+      "teamKey": "JNB",
+      "school": "Jonesboro",
+      "nickname": "Red Foxes",
+      "abbr": "JNB",
+      "stadium": "Delta Stadium",
+      "primaryHex": "#CC092F",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "CON",
+      "school": "Conway",
+      "nickname": "Teal Wave",
+      "abbr": "CON",
+      "stadium": "Teal Turf Stadium",
+      "primaryHex": "#006F71",
+      "secondaryHex": "#A27752"
+    },
+    {
+      "teamKey": "SBO",
+      "school": "Statesboro",
+      "nickname": "Ospreys",
+      "abbr": "SBO",
+      "stadium": "Swamp Stadium",
+      "primaryHex": "#011E41",
+      "secondaryHex": "#87714D"
+    },
+    {
+      "teamKey": "ATL",
+      "school": "Atlanta",
+      "nickname": "Blue Cats",
+      "abbr": "ATL",
+      "stadium": "Downtown Stadium",
+      "primaryHex": "#0039A6",
+      "secondaryHex": "#CC0000"
+    },
+    {
+      "teamKey": "HBG",
+      "school": "Harrisonburg",
+      "nickname": "Royals",
+      "abbr": "HBG",
+      "stadium": "Shenandoah Stadium",
+      "primaryHex": "#450084",
+      "secondaryHex": "#CBB677"
+    },
+    {
+      "teamKey": "LAF",
+      "school": "Lafayette",
+      "nickname": "Bayou Fire",
+      "abbr": "LAF",
+      "stadium": "Acadiana Stadium",
+      "primaryHex": "#CE181E",
+      "secondaryHex": "#0A0A0A"
+    },
+    {
+      "teamKey": "MON",
+      "school": "Monroe",
+      "nickname": "River Hawks",
+      "abbr": "MON",
+      "stadium": "Ouachita Stadium",
+      "primaryHex": "#840029",
+      "secondaryHex": "#BA9B37"
+    },
+    {
+      "teamKey": "HUN",
+      "school": "Huntington",
+      "nickname": "Stampede",
+      "abbr": "HUN",
+      "stadium": "Ohio River Stadium",
+      "primaryHex": "#00B140",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "NFK",
+      "school": "Norfolk",
+      "nickname": "Sovereigns",
+      "abbr": "NFK",
+      "stadium": "Tidewater Stadium",
+      "primaryHex": "#003057",
+      "secondaryHex": "#7C878E"
+    },
+    {
+      "teamKey": "MOB",
+      "school": "Mobile",
+      "nickname": "Gulf Cats",
+      "abbr": "MOB",
+      "stadium": "Gulf Stadium",
+      "primaryHex": "#00205B",
+      "secondaryHex": "#BF0D3E"
+    },
+    {
+      "teamKey": "HAT",
+      "school": "Hattiesburg",
+      "nickname": "Gold Hawks",
+      "abbr": "HAT",
+      "stadium": "Pine Belt Stadium",
+      "primaryHex": "#000000",
+      "secondaryHex": "#FFAB00"
+    },
+    {
+      "teamKey": "PKC",
+      "school": "Pike County",
+      "nickname": "Hoplites",
+      "abbr": "PKC",
+      "stadium": "Wiregrass Stadium",
+      "primaryHex": "#8A2432",
+      "secondaryHex": "#B3B5B8"
+    },
+    {
+      "teamKey": "RUS",
+      "school": "Ruston",
+      "nickname": "Bluedogs",
+      "abbr": "RUS",
+      "stadium": "Piney Stadium",
+      "primaryHex": "#002F8B",
+      "secondaryHex": "#E31B23"
+    },
+    {
+      "teamKey": "RBC",
+      "school": "Rubber City",
+      "nickname": "Racers",
+      "abbr": "RBC",
+      "stadium": "Summit Stadium",
+      "primaryHex": "#041E42",
+      "secondaryHex": "#A89968"
+    },
+    {
+      "teamKey": "MUN",
+      "school": "Muncie",
+      "nickname": "Redwings",
+      "abbr": "MUN",
+      "stadium": "White River Stadium",
+      "primaryHex": "#BA0C2F",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "WOO",
+      "school": "Wood County",
+      "nickname": "Kestrels",
+      "abbr": "WOO",
+      "stadium": "Black Swamp Stadium",
+      "primaryHex": "#FE5000",
+      "secondaryHex": "#4F2C1D"
+    },
+    {
+      "teamKey": "NIA",
+      "school": "Niagara",
+      "nickname": "Blizzard",
+      "abbr": "NIA",
+      "stadium": "Lakeshore Stadium",
+      "primaryHex": "#005BBB",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "MTP",
+      "school": "Mount Pleasant",
+      "nickname": "Pathfinders",
+      "abbr": "MTP",
+      "stadium": "Mid-Michigan Stadium",
+      "primaryHex": "#6A0032",
+      "secondaryHex": "#FFC82E"
+    },
+    {
+      "teamKey": "YPS",
+      "school": "Ypsilanti",
+      "nickname": "Harriers",
+      "abbr": "YPS",
+      "stadium": "Huron Stadium",
+      "primaryHex": "#006633",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "POR",
+      "school": "Portage",
+      "nickname": "Lightning",
+      "abbr": "POR",
+      "stadium": "Portage Stadium",
+      "primaryHex": "#002664",
+      "secondaryHex": "#EAAB00"
+    },
+    {
+      "teamKey": "BUT",
+      "school": "Butler County",
+      "nickname": "Scarlet Hawks",
+      "abbr": "BUT",
+      "stadium": "Cradle Stadium",
+      "primaryHex": "#C3142D",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "HVL",
+      "school": "Hocking Valley",
+      "nickname": "Wildcats",
+      "abbr": "HVL",
+      "stadium": "Hocking Stadium",
+      "primaryHex": "#00694E",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "GLC",
+      "school": "Glass City",
+      "nickname": "Comets",
+      "abbr": "GLC",
+      "stadium": "Glass City Stadium",
+      "primaryHex": "#15397F",
+      "secondaryHex": "#FFDA00"
+    },
+    {
+      "teamKey": "KAL",
+      "school": "Kalamazoo",
+      "nickname": "Colts",
+      "abbr": "KAL",
+      "stadium": "Kalamazoo Stadium",
+      "primaryHex": "#6C4023",
+      "secondaryHex": "#B5A167"
+    },
+    {
+      "teamKey": "AMH",
+      "school": "Amherst",
+      "nickname": "Foxes",
+      "abbr": "AMH",
+      "stadium": "Pioneer Valley Stadium",
+      "primaryHex": "#881C1C",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "SAC",
+      "school": "Sacramento",
+      "nickname": "Swarm",
+      "abbr": "SAC",
+      "stadium": "Capital Valley Stadium",
+      "primaryHex": "#043927",
+      "secondaryHex": "#C4B581"
+    },
+    {
+      "teamKey": "NEW",
+      "school": "Newark",
+      "nickname": "Diamonds",
+      "abbr": "NEW",
+      "stadium": "First State Stadium",
+      "primaryHex": "#00539F",
+      "secondaryHex": "#FFD200"
+    },
+    {
+      "teamKey": "SWT",
+      "school": "Sweetwater",
+      "nickname": "Egrets",
+      "abbr": "SWT",
+      "stadium": "Sweetwater Stadium",
+      "primaryHex": "#081E3F",
+      "secondaryHex": "#B6862C"
+    },
+    {
+      "teamKey": "JXS",
+      "school": "Calhoun County",
+      "nickname": "Rooks",
+      "abbr": "JXS",
+      "stadium": "Calhoun Stadium",
+      "primaryHex": "#CC0000",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "COB",
+      "school": "Cobb County",
+      "nickname": "Screech Owls",
+      "abbr": "COB",
+      "stadium": "Cobb Stadium",
+      "primaryHex": "#FDBB30",
+      "secondaryHex": "#0B1315"
+    },
+    {
+      "teamKey": "LYN",
+      "school": "Lynchburg",
+      "nickname": "Torches",
+      "abbr": "LYN",
+      "stadium": "Candler Mountain Stadium",
+      "primaryHex": "#0A254E",
+      "secondaryHex": "#C41230"
+    },
+    {
+      "teamKey": "MUR",
+      "school": "Murfreesboro",
+      "nickname": "Blue Hawks",
+      "abbr": "MUR",
+      "stadium": "Rutherford Stadium",
+      "primaryHex": "#0066CC",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "SPR",
+      "school": "Springfield",
+      "nickname": "Ozarks",
+      "abbr": "SPR",
+      "stadium": "Ozark Field",
+      "primaryHex": "#5E0009",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "LCR",
+      "school": "Las Cruces",
+      "nickname": "Chiles",
+      "abbr": "LCR",
+      "stadium": "Organ Mountain Stadium",
+      "primaryHex": "#8C0B42",
+      "secondaryHex": "#FFFFFF"
+    },
+    {
+      "teamKey": "HVT",
+      "school": "Huntsville",
+      "nickname": "Bandits",
+      "abbr": "HVT",
+      "stadium": "Pineywoods Stadium",
+      "primaryHex": "#F65A1A",
+      "secondaryHex": "#00205B"
+    },
+    {
+      "teamKey": "BGK",
+      "school": "Barren River",
+      "nickname": "Summits",
+      "abbr": "BGK",
+      "stadium": "Barren River Stadium",
+      "primaryHex": "#C60C30",
+      "secondaryHex": "#000000"
+    },
+    {
+      "teamKey": "SBN",
+      "school": "South Bend",
+      "nickname": "Shamrocks",
+      "abbr": "SBN",
+      "stadium": "Michiana Stadium",
+      "primaryHex": "#0C2340",
+      "secondaryHex": "#C99700"
+    },
+    {
+      "teamKey": "STO",
+      "school": "Storrs",
+      "nickname": "Wolfhounds",
+      "abbr": "STO",
+      "stadium": "Nutmeg Stadium",
+      "primaryHex": "#000E2F",
+      "secondaryHex": "#E4002B"
+    }
+  ]
+}
